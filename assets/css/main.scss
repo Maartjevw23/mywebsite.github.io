@@ -133,3 +133,16 @@ h1, h2, h3, h4, .page__title {
 .homepage-layout .page__title {
   margin-bottom: 1.2em !important; 
 }
+
+/* Zorg dat de website titel en menu-links op álle pagina's altijd wit zijn */
+.site-title, 
+.site-title:visited, 
+.masthead__menu-item a, 
+.masthead__menu-item a:visited {
+  color: #ffffff !important;
+}
+
+/* Kleur van de menu-links als je er met de muis overheen beweegt */
+.masthead__menu-item a:hover {
+  color: #dce6e9 !important;
+}
