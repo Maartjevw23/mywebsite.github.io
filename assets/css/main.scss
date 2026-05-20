@@ -134,15 +134,24 @@ h1, h2, h3, h4, .page__title {
   margin-bottom: 1.2em !important; 
 }
 
-/* Zorg dat de website titel en menu-links op álle pagina's altijd wit zijn */
-.site-title, 
-.site-title:visited, 
-.masthead__menu-item a, 
-.masthead__menu-item a:visited {
+/* Ultieme override voor de complete header/masthead */
+.masthead, 
+.masthead *,
+.masthead a, 
+.masthead a:link, 
+.masthead a:visited, 
+.masthead__menu-item a,
+.masthead__menu-item a:visited,
+.site-title,
+.site-title:visited {
   color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important; /* Extra push voor Safari/Apple browsers */
 }
 
-/* Kleur van de menu-links als je er met de muis overheen beweegt */
+/* Hover kleur voor de menu-items */
+.masthead a:hover,
 .masthead__menu-item a:hover {
   color: #dce6e9 !important;
+  -webkit-text-fill-color: #dce6e9 !important;
+  text-decoration: none !important;
 }
