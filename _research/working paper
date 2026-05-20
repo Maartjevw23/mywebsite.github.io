@@ -56,6 +56,17 @@ share: false
 
 <h2>Working papers</h2>
 
+<h3>Spousal and Intergenerational Effects of Survivor Benefit Reductions (JMP)</h3>
+
+<details>
+  <summary style="margin-top: 0.5em;">▸ Abstract</summary>
+  <div class="abstract-text">
+    <p>This paper studies household responses to survivor benefit reductions following spousal death, exploiting two Dutch reforms to estimate causal effects on widows and their children. Using administrative data in a regression discontinuity design, I find that a stricter means test on other sources of income leads to a reduction in widow's employment income, without an impact on employment. Intergenerational effects are concentrated in sons below 18 at the time of death, who have lower educational attainment and reduced earnings in adulthood. A reform restricting benefit eligibility to widows caring for a minor child leads widows to increase employment and substitute into other public programs upon losing eligibility, with no anticipatory response beforehand. Daughters who experienced paternal death between ages 19 and 23 - whose mothers most often substitute into social assistance - have persistently higher social assistance use in adulthood, suggesting an intergenerational cycle of program dependence. My findings underscore the importance of accounting for intergenerational effects, as incentives to discourage maternal reliance on benefits can have unintended negative consequences for children. Additionally, the results highlight that first- and second-generation effects of survivor benefit policies depend on benefit structure, not merely benefit level.</p>
+  </div>
+</details>
+
+<hr>
+
 <h3>Rising Temperatures and Domestic Violence in Peru: Evidence and Mechanisms</h3>
 <p class="author-line"><em>with <a href="https://sites.google.com/view/fiorellaparramujica" target="_blank">Fiorella Parra-Mujica</a></em></p>
 
@@ -81,17 +92,6 @@ share: false
 <hr>
 
 <h2>Work in progress</h2>
-
-<h3>Spousal and Intergenerational Effects of Survivor Benefit Reductions (job market paper)</h3>
-
-<details>
-  <summary style="margin-top: 0.5em;">▸ Abstract</summary>
-  <div class="abstract-text">
-    <p>This paper studies household responses to survivor benefit reductions following spousal death, exploiting two Dutch reforms to estimate causal effects on widows and their children. Using administrative data in a regression discontinuity design, I find that a stricter means test on other sources of income leads to a reduction in widow's employment income, without an impact on employment. Intergenerational effects are concentrated in sons below 18 at the time of death, who have lower educational attainment and reduced earnings in adulthood. A reform restricting benefit eligibility to widows caring for a minor child leads widows to increase employment and substitute into other public programs upon losing eligibility, with no anticipatory response beforehand. Daughters who experienced paternal death between ages 19 and 23 - whose mothers most often substitute into social assistance - have persistently higher social assistance use in adulthood, suggesting an intergenerational cycle of program dependence. My findings underscore the importance of accounting for intergenerational effects, as incentives to discourage maternal reliance on benefits can have unintended negative consequences for children. Additionally, the results highlight that first- and second-generation effects of survivor benefit policies depend on benefit structure, not merely benefit level.</p>
-  </div>
-</details>
-
-<hr>
 
 <h3>Health and Marriage</h3>
 <p class="author-line"><em>with <a href="https://www.carolinaarteaga.com" target="_blank">Carolina Arteaga</a>, <a href="https://www.pilargarciagomez.com/" target="_blank">Pilar Garcia Gomez</a> and <a href="https://www.nataliavigezzi.com" target="_blank">Natalia Vigezzi</a></em></p>
